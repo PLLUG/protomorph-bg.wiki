@@ -14,7 +14,7 @@
 * **development** - contains development version of the code with all latest features implemented
   * Direct commits of any changes into development are forbidden.
   * development branch should be protected from direct commits.
-  * Allowed merge requests of personal feature branches to the development branch.
+  * Allowed merge requests of personal feature branches to the **development** branch.
   * When the code in the branch has enough features and ready for release - code should be merged into the **master** branch
 
 
