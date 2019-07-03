@@ -4,6 +4,7 @@ On this page, all project related questions should be written down, that team sh
 
 ### Question list:
 1. Discuss the concept of export and what we should have in Export Configuration Dialog(or should we have one) for the first iteration.
+2. ...
 
 ## 11 July 2018
 
