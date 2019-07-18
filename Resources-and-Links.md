@@ -5,5 +5,5 @@
 4. [BGG Board Game Design](https://boardgamegeek.com/thread/933849/designers-resources-list) - The designer's resources list
 5. [Playing Cards: Formatting & Templates](https://www.printplaygames.com/prototypes/formatting-guidelines/card-formatting-templates/) - this website could be used as a reference for placing cards on paper
 
-###Project related links
+### Project related links
 1. [Draft project architecture](https://yuml.me/edit/8111396f)
